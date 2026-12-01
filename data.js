@@ -744,9 +744,9 @@
         kicker: T('西甲', '西甲', 'La Liga', 'Liga'),
         value: '25',
         unit: T('球', '球', 'goals', 'buts'),
-        title: T('2026 西甲金靴', '2026 西甲金靴', '2026 La Liga Golden Boot', 'Soulier d’Or de Liga 2026'),
-        desc: T('联赛射手榜第一，禁区里最稳的那个点。', '聯賽射手榜第一，禁區裡最穩的那個點。', 'Top of the league scoring chart — the safest option inside the box.', 'Meilleur buteur du championnat, l’option la plus sûre dans la surface.'),
-        badge: T('金靴', '金靴', 'Golden Boot', 'Soulier d’Or')
+        title: T('本赛季西甲进球（自动更新）', '本賽季西甲進球（自動更新）', 'La Liga goals this season (auto-updated)', 'Buts en Liga cette saison (mise à jour auto)'),
+        desc: T('每天自动更新一次，数据来自 football-data.org。', '每天自動更新一次，資料來自 football-data.org。', 'Refreshed once a day from football-data.org.', 'Actualisé une fois par jour depuis football-data.org.'),
+        badge: T('LIVE', 'LIVE', 'LIVE', 'LIVE')
       },
       {
         id: 'ucl',
