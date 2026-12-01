@@ -54,6 +54,7 @@
       'nav.data': T('数据', '數據', 'Stats', 'Chiffres'),
       'nav.moments': T('名场面', '名場面', 'Moments', 'Moments'),
       'nav.wall': T('态度墙', '態度牆', 'Fan wall', 'Mur des avis'),
+      'nav.talk': T('留言', '留言', 'Comments', 'Commentaires'),
       'nav.open': T('打开菜单', '開啟選單', 'Open menu', 'Ouvrir le menu'),
       'nav.close': T('关闭菜单', '關閉選單', 'Close menu', 'Fermer le menu'),
       'lang.label': T('语言', '語言', 'Language', 'Langue'),
